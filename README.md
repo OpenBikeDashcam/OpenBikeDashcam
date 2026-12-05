@@ -5,15 +5,15 @@
 
 <sub>*Hinweis: Es handelt sich bei Zahlungen über den angegebenen Link um eine freiwillige finanzielle Zuwendung ohne Gegenleistung. Der Code und jegliche Bauanleitungen können unter Berücksichtigung der u.s. Lizenz kostenfrei heruntergeladen und verwendet werden. "Spende" steht daher in Anführungszeichen, weil ich kein Verein bin und es sich daher nicht um eine Spende im rechtlichen Sinne handelt.*</sub>
 
+# update 05.12.2026: neue Funktionen und aktuelle Änderungen:
+- privacy zones: Definitionen von Zonen, in denen die GPS Koordinaten nicht gesichert werden. Definition über Koordinaten und Radius.
+- Wechsel vom Radarsensor auf einen TF-Luna Lidar. Dadurch entfällt auch die aufwändige Einrichtung des Radarmoduls (Herstellerkonto erstellen, per Software am PC die Firmware flashen)
+  
 # update 16.10.2026: volle Kompatibilität zum Open Bike Sensor (Dashcamversion 2)
 - im OBS-Modus wird per Taste 3 der Überholvorgang bestätigt. Die Sicherung eines Videosegmentes wird nicht über den Abstandswert ausgelöst, sondern nur über einen Tastendruck getriggert.
   (Normaler Modus: speichern wenn Abstand zu gering ODER Taster1/2/3 gedrückt wurden)
 - export einer CSV Datei im Open Bike Sensor Format
 
-# update 05.12.2026: neue Funktionen und aktuelle Änderungen:
-- privacy zones: Definitionen von Zonen, in denen die GPS Koordinaten nicht gesichert werden. Definition über Koordinaten und Radius.
-- Wechsel vom Radarsensor auf einen TF-Luna Lidar. Dadurch entfällt auch die aufwändige Einrichtung des Radarmoduls (Herstellerkonto erstellen, per Software am PC die Firmware flashen)
-  
 # update 09.08.2026: Version 2 kommt bald!
  <img src="/images/Beispielvideo.gif" alt="open Bike Dashcam Beispielvideo" width="600">
 eine neue Version steht kurz vor der Veröffentlichung. Hier die haupt-features: 
