@@ -9,11 +9,14 @@
 - im OBS-Modus wird per Taste 3 der Überholvorgang bestätigt. Die Sicherung eines Videosegmentes wird nicht über den Abstandswert ausgelöst, sondern nur über einen Tastendruck getriggert.
   (Normaler Modus: speichern wenn Abstand zu gering ODER Taster1/2/3 gedrückt wurden)
 - export einer CSV Datei im Open Bike Sensor Format
+
+# update 05.12.2026: neue Funktionen und aktuelle Änderungen:
+- privacy zones: Definitionen von Zonen, in denen die GPS Koordinaten nicht gesichert werden. Definition über Koordinaten und Radius.
+- Wechsel vom Radarsensor auf einen TF-Luna Lidar. Dadurch entfällt auch die aufwändige Einrichtung des Radarmoduls (Herstellerkonto erstellen, per Software am PC die Firmware flashen)
   
 # update 09.08.2026: Version 2 kommt bald!
  <img src="/images/Beispielvideo.gif" alt="open Bike Dashcam Beispielvideo" width="600">
 eine neue Version steht kurz vor der Veröffentlichung. Hier die haupt-features: 
-
 - Wechsel vom Pi 5 auf den Raspberry Pi Zero2!
 - eingebautes GPS (unabhängig von Smartphone)
 - live Abstand wird per universellem bluetooth heart rate value gestreamt (kein Einwählen in einen hotspot mehr notwendig)
