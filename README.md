@@ -5,7 +5,7 @@
 
 <sub>*Hinweis: Es handelt sich bei Zahlungen über den angegebenen Link um eine freiwillige finanzielle Zuwendung ohne Gegenleistung. Der Code und jegliche Bauanleitungen können unter Berücksichtigung der u.s. Lizenz kostenfrei heruntergeladen und verwendet werden. "Spende" steht daher in Anführungszeichen, weil ich kein Verein bin und es sich daher nicht um eine Spende im rechtlichen Sinne handelt.*</sub>
 
-# update 05.12.2026: neue Funktionen und aktuelle Änderungen:
+# update 05.12.2026: neue Funktionen und aktuelle Änderungen der kommenden Version:
 - privacy zones: Definitionen von Zonen, in denen die GPS Koordinaten nicht gesichert werden. Definition über Koordinaten und Radius.
 - Wechsel vom Radarsensor auf einen TF-Luna Lidar. Dadurch entfällt auch die aufwändige Einrichtung des Radarmoduls (Herstellerkonto erstellen, per Software am PC die Firmware flashen)
   
